@@ -1,0 +1,6 @@
+@BorrowVue.Api_HostAddress = http://localhost:5199
+
+GET {{BorrowVue.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
